@@ -1,6 +1,7 @@
 # Functional Documentation of Goodnotes
 
-### Documents
+![Goodnotes screenshot](https://github.com/user-attachments/assets/79d02896-55dc-4fdb-a732-c799688d442b)
+
 Stored by type, name or date. You may choose which order you'd like. 
 
 ### Settings
