@@ -3,8 +3,6 @@
 ### Documents
 Stored by type, name or date. You may choose which order you'd like. 
 
-![Goodnotes screenshot](https://github.com/user-attachments/assets/74e86a41-496c-4385-aa55-a4d19387a3ec)
-
 ### Settings
 Placed at the top right corner of the screen, right next to the **notification** bell 
 
